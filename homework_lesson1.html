@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homework: Who I am and what I do</title>
+<style>
+  :root{--ink:#1C2840;--body:#46516A;--accent:#2F6F73;--bg:#F7F6F2;--card:#FDFDFB;--line:#D9DEE5;--ok:#1f7a4d;--bad:#b3261e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+  h1{color:var(--ink);font-size:28px;line-height:1.25;margin:0 0 24px}
+  h2{color:var(--ink);font-size:20px;margin:0 0 6px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;margin:0 0 22px}
+  .instr{margin:0 0 16px}
+  .note table{border-collapse:collapse;width:100%;margin:8px 0}
+  .note td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  .note b{color:var(--accent)}
+  ol{padding-left:22px;margin:0}
+  li{margin:0 0 12px}
+  select,input[type=text],textarea{font:inherit;color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:3px 8px;background:#fff}
+  input[type=text]{width:190px}
+  textarea{width:100%;min-height:200px;padding:10px;resize:vertical}
+  .bank{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .bank span{background:#EDF1F4;color:var(--ink);border-radius:20px;padding:4px 14px;font-weight:600}
+  .ok{border-color:var(--ok)!important;background:#eef8f2}
+  .bad{border-color:var(--bad)!important;background:#fdf0ef}
+  button{font:inherit;cursor:pointer;border:0;border-radius:10px}
+  .check{background:var(--accent);color:#fff;padding:8px 18px;margin-top:6px}
+  .send{display:block;width:100%;background:var(--ink);color:#fff;font-size:20px;font-weight:700;padding:16px;margin-top:14px}
+  .send:disabled{background:#9aa3b5;cursor:not-allowed}
+  label{font-weight:600;color:var(--ink)}
+  #name{width:100%;margin-top:6px;padding:8px 10px}
+  #status{margin-top:14px;font-weight:600;color:var(--ink);text-align:center}
+</style>
+</head>
+<body>
+<main>
+<h1>Homework: Who I am and what I do</h1>
+
+<section class="card note">
+  <h2>Grammar note</h2>
+  <table>
+    <tr><td>he / she / it + verb<b>-s</b></td><td>She work<b>s</b> in a ministry. Our department deal<b>s</b> with Poland.</td></tr>
+    <tr><td><b>doesn't / does</b> + verb (no -s)</td><td>He <b>doesn't</b> speak French. <b>Does</b> she travel abroad?</td></tr>
+    <tr><td>no other verb → <b>am / is / are</b></td><td>She <b>is</b> responsible for the visit. My colleagues <b>are</b> busy.</td></tr>
+  </table>
+</section>
+
+<section class="card" id="ex1">
+  <h2>1. Choose the correct form</h2>
+  <p class="instr">Read about a new colleague. Choose the correct option in each sentence.</p>
+  <ol>
+    <li>Daniel <select data-a="works"><option></option><option>work</option><option>works</option><option>is work</option></select> in the Department for International Cooperation.</li>
+    <li>He <select data-a="is"><option></option><option>—</option><option>is</option><option>are</option></select> an advisor.</li>
+    <li>He <select data-a="deals"><option></option><option>deal</option><option>deals</option><option>dealing</option></select> with partnerships in Asia.</li>
+    <li>His team <select data-a="is"><option></option><option>is</option><option>are</option><option>—</option></select> very small, only three people.</li>
+    <li>He <select data-a="doesn't speak"><option></option><option>don't speak</option><option>doesn't speaks</option><option>doesn't speak</option></select> Chinese, but he is learning it.</li>
+    <li><select data-a="Does"><option></option><option>Do</option><option>Does</option><option>Is</option></select> he often travel abroad?</li>
+    <li>His colleagues <select data-a="are"><option></option><option>is</option><option>are</option><option>—</option></select> very friendly.</li>
+    <li>He usually <select data-a="finishes"><option></option><option>finish</option><option>finishs</option><option>finishes</option></select> work at six o'clock.</li>
+  </ol>
+  <button class="check" data-ex="ex1">Check</button>
+</section>
+
+<section class="card" id="ex2">
+  <h2>2. Complete with words from the lesson</h2>
+  <p class="instr">Complete the sentences with the words from the box. Use each word once.</p>
+  <div class="bank"><span>abroad</span><span>counterpart</span><span>deputy</span><span>delegation</span><span>advisor</span><span>in charge of</span></div>
+  <ol>
+    <li>A <input type="text" data-a="delegation"> from Japan visits our ministry on Monday.</li>
+    <li>The minister is away, so his <input type="text" data-a="deputy"> meets the guests.</li>
+    <li>She is an <input type="text" data-a="advisor|adviser"> on European law. Many people ask her for advice.</li>
+    <li>My French <input type="text" data-a="counterpart"> does the same job as me in Paris.</li>
+    <li>Our team travels <input type="text" data-a="abroad"> three or four times a year.</li>
+    <li>Who is <input type="text" data-a="in charge of"> the new project?</li>
+  </ol>
+  <button class="check" data-ex="ex2">Check</button>
+</section>
+
+<section class="card" id="ex3">
+  <h2>3. Write a short email</h2>
+  <p class="instr">A foreign counterpart visits your office next week. Write a short email (6–8 sentences). Introduce yourself and one colleague. Say what your department deals with, what you are responsible for and what your colleague does every day.</p>
+  <textarea id="email" placeholder="Dear …,"></textarea>
+</section>
+
+<section class="card">
+  <label for="name">Твоє ім’я</label>
+  <input type="text" id="name" autocomplete="off">
+  <button class="send" id="send" disabled>Надіслати викладачеві</button>
+  <div id="status"></div>
+</section>
+</main>
+
+<script>
+const norm = s => s.trim().toLowerCase().replace(/[’`]/g,"'").replace(/\s+/g," ");
+document.querySelectorAll(".check").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll("#" + btn.dataset.ex + " [data-a]").forEach(el => {
+    const ok = el.dataset.a.split("|").some(a => norm(a) === norm(el.value));
+    el.classList.toggle("ok", ok); el.classList.toggle("bad", !ok);
+  });
+}));
+document.querySelectorAll("[data-a]").forEach(el => el.addEventListener("input", () => el.classList.remove("ok","bad")));
+
+const nameEl = document.getElementById("name"), sendBtn = document.getElementById("send"), statusEl = document.getElementById("status");
+nameEl.addEventListener("input", () => { sendBtn.disabled = !nameEl.value.trim(); });
+
+function itemText(li){
+  const c = li.cloneNode(true);
+  c.querySelectorAll("select,input").forEach((el,i) => {
+    const orig = li.querySelectorAll("select,input")[i];
+    el.replaceWith("[" + (orig.value.trim() || "—") + "]");
+  });
+  return c.textContent.replace(/\s+/g," ").trim();
+}
+function collect(){
+  const lines = ["Homework: Who I am and what I do", "Ім’я: " + nameEl.value.trim(), "Дата: " + new Date().toLocaleString(), ""];
+  ["ex1","ex2"].forEach(id => {
+    const sec = document.getElementById(id);
+    lines.push(sec.querySelector("h2").textContent, sec.querySelector(".instr").textContent);
+    sec.querySelectorAll("li").forEach((li,i) => lines.push((i+1) + ". " + itemText(li)));
+    lines.push("");
+  });
+  const s3 = document.getElementById("ex3");
+  lines.push(s3.querySelector("h2").textContent, s3.querySelector(".instr").textContent, "Відповідь:", document.getElementById("email").value.trim() || "—");
+  return lines.join("\n");
+}
+function chunks(text, max){
+  const out = []; let cur = "";
+  text.split("\n").forEach(line => {
+    while (line.length > max) { if (cur) { out.push(cur); cur = ""; } out.push(line.slice(0,max)); line = line.slice(max); }
+    if ((cur + "\n" + line).length > max) { out.push(cur); cur = line; } else { cur = cur ? cur + "\n" + line : line; }
+  });
+  if (cur) out.push(cur);
+  return out;
+}
+sendBtn.addEventListener("click", async () => {
+  sendBtn.disabled = true; statusEl.textContent = "";
+  try {
+    for (const part of chunks(collect(), 3500)) {
+      const r = await fetch("https://api.telegram.org/bot9175567827:AAFhCCXq1OYnAJsgwSdDSVTBG-o5NfIBGj8/sendMessage", {
+        method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({chat_id: "711632595", text: part})
+      });
+      const j = await r.json();
+      if (!r.ok || !j.ok) throw new Error("send failed");
+    }
+    sendBtn.replaceWith(Object.assign(document.createElement("div"), {id:"done", textContent:"Надіслано ✅", style:"text-align:center;font-size:22px;font-weight:700;color:#1C2840;margin-top:14px"}));
+  } catch (e) {
+    statusEl.textContent = "Не вдалося надіслати, зроби скриншот і надішли викладачеві";
+    sendBtn.disabled = !nameEl.value.trim();
+  }
+});
+</script>
+</body>
+</html>
