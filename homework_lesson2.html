@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homework: This week at work</title>
+<style>
+  :root{--ink:#1C2840;--body:#46516A;--accent:#2F6F73;--bg:#F7F6F2;--card:#FDFDFB;--line:#D9DEE5;--ok:#1f7a4d;--bad:#b3261e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+  h1{color:var(--ink);font-size:28px;line-height:1.25;margin:0 0 24px}
+  h2{color:var(--ink);font-size:20px;margin:0 0 6px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;margin:0 0 22px}
+  .instr{margin:0 0 16px}
+  .note table{border-collapse:collapse;width:100%;margin:8px 0}
+  .note td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  .note b{color:var(--accent)}
+  ol{padding-left:22px;margin:0}
+  li{margin:0 0 12px}
+  select,input[type=text],textarea{font:inherit;color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:3px 8px;background:#fff}
+  input[type=text]{width:190px}
+  textarea{width:100%;min-height:200px;padding:10px;resize:vertical}
+  .bank{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .bank span{background:#EDF1F4;color:var(--ink);border-radius:20px;padding:4px 14px;font-weight:600}
+  .ok{border-color:var(--ok)!important;background:#eef8f2}
+  .bad{border-color:var(--bad)!important;background:#fdf0ef}
+  button{font:inherit;cursor:pointer;border:0;border-radius:10px}
+  .check{background:var(--accent);color:#fff;padding:8px 18px;margin-top:6px}
+  .send{display:block;width:100%;background:var(--ink);color:#fff;font-size:20px;font-weight:700;padding:16px;margin-top:14px}
+  .send:disabled{background:#9aa3b5;cursor:not-allowed}
+  label{font-weight:600;color:var(--ink)}
+  #name{width:100%;margin-top:6px;padding:8px 10px}
+  #status{margin-top:14px;font-weight:600;color:var(--ink);text-align:center}
+</style>
+</head>
+<body>
+<main>
+<h1>Homework: This week at work</h1>
+
+<section class="card note">
+  <h2>Grammar note</h2>
+  <table>
+    <tr><td><b>Present Simple</b>: usually, every week</td><td>She usually <b>writes</b> reports. He <b>doesn’t travel</b> much.</td></tr>
+    <tr><td><b>Present Continuous</b>: now, this week</td><td>She <b>is writing</b> a report at the moment. They <b>aren’t travelling</b> this month.</td></tr>
+    <tr><td><b>will</b>: decisions, offers, opinions about the future</td><td><b>I’ll call</b> you back. I think the talks <b>will go</b> well.</td></tr>
+    <tr><td>No -ing: know, want, need, like, understand</td><td>I <b>know</b> him. (not I’m knowing)</td></tr>
+  </table>
+</section>
+
+<section class="card" id="ex1">
+  <h2>1. Present Simple or Present Continuous?</h2>
+  <p class="instr">Read about Victor. Put the verbs in brackets in the correct form.</p>
+  <ol>
+    <li>Victor <input type="text" data-a="works"> (work) in the press office of the ministry.</li>
+    <li>He usually <input type="text" data-a="writes"> (write) two press releases a week.</li>
+    <li>But this week he <input type="text" data-a="isn't writing|is not writing|'s not writing"> (not / write) press releases.</li>
+    <li>He <input type="text" data-a="is helping|'s helping"> (help) the protocol team, because a delegation from Japan is here.</li>
+    <li>At the moment he <input type="text" data-a="is preparing|'s preparing"> (prepare) the schedule for the guests.</li>
+    <li>He <input type="text" data-a="doesn't like|does not like"> (not / like) long meetings,</li>
+    <li>but he <input type="text" data-a="understands"> (understand) that this visit is very important.</li>
+    <li>Right now his phone <input type="text" data-a="is ringing|'s ringing"> (ring) again!</li>
+  </ol>
+  <button class="check" data-ex="ex1">Check</button>
+</section>
+
+<section class="card" id="ex2">
+  <h2>2. Choose the correct option</h2>
+  <p class="instr">Choose the best word or words for each gap.</p>
+  <ol>
+    <li>“The printer isn’t working.” “Don’t worry, I <select data-a="will send"><option></option><option>send</option><option>will send</option><option>am sending</option></select> the documents to your email.”</li>
+    <li>The minister is ill, so we need to <select data-a="postpone"><option></option><option>take over</option><option>set up</option><option>postpone</option></select> the meeting.</li>
+    <li>“Can you call the embassy?” “Sure, I <select data-a="will call"><option></option><option>call</option><option>will call</option><option>calling</option></select> them right now.”</li>
+    <li>Anna is leaving the department, and Dan will <select data-a="take over"><option></option><option>set up</option><option>take over</option><option>postpone</option></select> her job.</li>
+    <li>I <select data-a="don't think"><option></option><option>think</option><option>don't think</option><option>won't think</option></select> the talks will be easy. The two sides want very different things.</li>
+    <li>Please send me the <select data-a="agenda"><option></option><option>draft</option><option>schedule</option><option>agenda</option></select> for Thursday. I want to see the topics of the meeting.</li>
+    <li>“Will the ambassador come to the reception?” “Yes, he <select data-a="will"><option></option><option>does</option><option>will</option><option>is</option></select>.”</li>
+    <li>This is only the first <select data-a="draft"><option></option><option>agenda</option><option>draft</option><option>talks</option></select> of the report. It isn’t finished.</li>
+  </ol>
+  <button class="check" data-ex="ex2">Check</button>
+</section>
+
+<section class="card" id="ex3">
+  <h2>3. Write an email</h2>
+  <p class="instr">A foreign counterpart visits your ministry next week. Write a short email to her (6–8 sentences). Say what your department usually does, what you are working on at the moment and what will happen during the visit. Offer your help with <b>I’ll …</b>.</p>
+  <textarea id="email" placeholder="Dear Ms …,"></textarea>
+</section>
+
+<section class="card">
+  <label for="name">Твоє ім’я</label>
+  <input type="text" id="name" autocomplete="off">
+  <button class="send" id="send" disabled>Надіслати викладачеві</button>
+  <div id="status"></div>
+</section>
+</main>
+
+<script>
+const norm = s => s.trim().toLowerCase().replace(/[’`]/g,"'").replace(/\s+/g," ").replace(/[.!?]$/,"");
+document.querySelectorAll(".check").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll("#" + btn.dataset.ex + " [data-a]").forEach(el => {
+    const ok = el.dataset.a.split("|").some(a => norm(a) === norm(el.value));
+    el.classList.toggle("ok", ok); el.classList.toggle("bad", !ok);
+  });
+}));
+document.querySelectorAll("[data-a]").forEach(el => el.addEventListener("input", () => el.classList.remove("ok","bad")));
+
+const nameEl = document.getElementById("name"), sendBtn = document.getElementById("send"), statusEl = document.getElementById("status");
+nameEl.addEventListener("input", () => { sendBtn.disabled = !nameEl.value.trim(); });
+
+function itemText(li){
+  const c = li.cloneNode(true);
+  c.querySelectorAll("select,input").forEach((el,i) => {
+    const orig = li.querySelectorAll("select,input")[i];
+    el.replaceWith("[" + (orig.value.trim() || "—") + "]");
+  });
+  return c.textContent.replace(/\s+/g," ").trim();
+}
+function collect(){
+  const lines = ["Homework: This week at work", "Ім’я: " + nameEl.value.trim(), "Дата: " + new Date().toLocaleString(), ""];
+  ["ex1","ex2"].forEach(id => {
+    const sec = document.getElementById(id);
+    lines.push(sec.querySelector("h2").textContent, sec.querySelector(".instr").textContent);
+    sec.querySelectorAll("li").forEach((li,i) => lines.push((i+1) + ". " + itemText(li)));
+    lines.push("");
+  });
+  const s3 = document.getElementById("ex3");
+  lines.push(s3.querySelector("h2").textContent, s3.querySelector(".instr").textContent, "Відповідь:", document.getElementById("email").value.trim() || "—");
+  return lines.join("\n");
+}
+function chunks(text, max){
+  const out = []; let cur = "";
+  text.split("\n").forEach(line => {
+    while (line.length > max) { if (cur) { out.push(cur); cur = ""; } out.push(line.slice(0,max)); line = line.slice(max); }
+    if ((cur + "\n" + line).length > max) { out.push(cur); cur = line; } else { cur = cur ? cur + "\n" + line : line; }
+  });
+  if (cur) out.push(cur);
+  return out;
+}
+sendBtn.addEventListener("click", async () => {
+  sendBtn.disabled = true; statusEl.textContent = "";
+  try {
+    for (const part of chunks(collect(), 3500)) {
+      const r = await fetch("https://api.telegram.org/bot9175567827:AAFhCCXq1OYnAJsgwSdDSVTBG-o5NfIBGj8/sendMessage", {
+        method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({chat_id: "711632595", text: part})
+      });
+      const j = await r.json();
+      if (!r.ok || !j.ok) throw new Error("send failed");
+    }
+    sendBtn.replaceWith(Object.assign(document.createElement("div"), {id:"done", textContent:"Надіслано ✅", style:"text-align:center;font-size:22px;font-weight:700;color:#1C2840;margin-top:14px"}));
+  } catch (e) {
+    statusEl.textContent = "Не вдалося надіслати, зроби скриншот і надішли викладачеві";
+    sendBtn.disabled = !nameEl.value.trim();
+  }
+});
+</script>
+</body>
+</html>
